@@ -1,6 +1,6 @@
 # Bot Analytics Dashboard
 
-Interactive dashboard to visualize **daily bot visits** (Googlebot, Bingbot, GPTBot, AhrefsBot, etc.) parsed from server **access logs**. Built with **Next.js + @nivo/line** and styled with Tailwind.
+Interactive dashboard created by Rus Madrigal to visualize **daily bot visits** (Googlebot, Bingbot, GPTBot, AhrefsBot, etc.) parsed from server **access logs**. Built with **Next.js + @nivo/line** and styled with Tailwind.
 
 ![Preview](./public/og.png)
 
